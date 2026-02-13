@@ -1,0 +1,13 @@
+[project]
+name = "edge-tts-doc-to-audio"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "edge-tts>=7.2.7",
+    "fastapi>=0.129.0",
+    "pypdf>=6.7.0",
+    "python-multipart>=0.0.22",
+    "uvicorn>=0.40.0",
+]
